@@ -1,0 +1,4 @@
+D:/THERMACORE_cpp_code/build/CMakeFiles/thermal_sim.dir
+D:/THERMACORE_cpp_code/build/CMakeFiles/thermal_test.dir
+D:/THERMACORE_cpp_code/build/CMakeFiles/edit_cache.dir
+D:/THERMACORE_cpp_code/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_soc_top_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_soc_top" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="198.601 ns"></ZoomEndTime>
+      <Cursor1Time time="14.600 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="253"></NameColumnWidth>
+      <ValueColumnWidth column_width="290"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="109" />
+   <wvobject fp_name="/tb_soc_top/tx" type="logic">
+      <obj_property name="ElementShortName">tx</obj_property>
+      <obj_property name="ObjectShortName">tx</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/pwm_out" type="logic">
+      <obj_property name="ElementShortName">pwm_out</obj_property>
+      <obj_property name="ObjectShortName">pwm_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/buzzer" type="logic">
+      <obj_property name="ElementShortName">buzzer</obj_property>
+      <obj_property name="ObjectShortName">buzzer</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/tx" type="logic">
+      <obj_property name="ElementShortName">tx</obj_property>
+      <obj_property name="ObjectShortName">tx</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/rx" type="logic">
+      <obj_property name="ElementShortName">rx</obj_property>
+      <obj_property name="ObjectShortName">rx</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/pwm_out" type="logic">
+      <obj_property name="ElementShortName">pwm_out</obj_property>
+      <obj_property name="ObjectShortName">pwm_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/buzzer" type="logic">
+      <obj_property name="ElementShortName">buzzer</obj_property>
+      <obj_property name="ObjectShortName">buzzer</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/raw_temp_in" type="array">
+      <obj_property name="ElementShortName">raw_temp_in[31:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_temp_in[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/bus_addr" type="array">
+      <obj_property name="ElementShortName">bus_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">bus_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/bus_wdata" type="array">
+      <obj_property name="ElementShortName">bus_wdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">bus_wdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/bus_rdata" type="array">
+      <obj_property name="ElementShortName">bus_rdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">bus_rdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/bus_write_en" type="logic">
+      <obj_property name="ElementShortName">bus_write_en</obj_property>
+      <obj_property name="ObjectShortName">bus_write_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/bus_valid" type="logic">
+      <obj_property name="ElementShortName">bus_valid</obj_property>
+      <obj_property name="ObjectShortName">bus_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/is_uart" type="logic">
+      <obj_property name="ElementShortName">is_uart</obj_property>
+      <obj_property name="ObjectShortName">is_uart</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/is_gpio" type="logic">
+      <obj_property name="ElementShortName">is_gpio</obj_property>
+      <obj_property name="ObjectShortName">is_gpio</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/uart_rdata" type="array">
+      <obj_property name="ElementShortName">uart_rdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">uart_rdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/mem_addr" type="array">
+      <obj_property name="ElementShortName">mem_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/mem_wdata" type="array">
+      <obj_property name="ElementShortName">mem_wdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_wdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/mem_rdata" type="array">
+      <obj_property name="ElementShortName">mem_rdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_rdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/mem_write_external" type="logic">
+      <obj_property name="ElementShortName">mem_write_external</obj_property>
+      <obj_property name="ObjectShortName">mem_write_external</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/mem_valid" type="logic">
+      <obj_property name="ElementShortName">mem_valid</obj_property>
+      <obj_property name="ObjectShortName">mem_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/instruction" type="array">
+      <obj_property name="ElementShortName">instruction[31:0]</obj_property>
+      <obj_property name="ObjectShortName">instruction[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/rs1_data" type="array">
+      <obj_property name="ElementShortName">rs1_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rs1_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/rs2_data" type="array">
+      <obj_property name="ElementShortName">rs2_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rs2_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/reg_write_data" type="array">
+      <obj_property name="ElementShortName">reg_write_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg_write_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/imm" type="array">
+      <obj_property name="ElementShortName">imm[31:0]</obj_property>
+      <obj_property name="ObjectShortName">imm[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/alu_result" type="array">
+      <obj_property name="ElementShortName">alu_result[31:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_result[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/alu_b" type="array">
+      <obj_property name="ElementShortName">alu_b[31:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_b[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/alu_op" type="array">
+      <obj_property name="ElementShortName">alu_op[2:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_op[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/alu_src" type="logic">
+      <obj_property name="ElementShortName">alu_src</obj_property>
+      <obj_property name="ObjectShortName">alu_src</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/reg_write" type="logic">
+      <obj_property name="ElementShortName">reg_write</obj_property>
+      <obj_property name="ObjectShortName">reg_write</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/mem_read" type="logic">
+      <obj_property name="ElementShortName">mem_read</obj_property>
+      <obj_property name="ObjectShortName">mem_read</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/mem_write" type="logic">
+      <obj_property name="ElementShortName">mem_write</obj_property>
+      <obj_property name="ObjectShortName">mem_write</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/pc" type="array">
+      <obj_property name="ElementShortName">pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/next_pc" type="array">
+      <obj_property name="ElementShortName">next_pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">next_pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/mem_read_data" type="array">
+      <obj_property name="ElementShortName">mem_read_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_read_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/mem_to_reg" type="logic">
+      <obj_property name="ElementShortName">mem_to_reg</obj_property>
+      <obj_property name="ObjectShortName">mem_to_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/jump" type="logic">
+      <obj_property name="ElementShortName">jump</obj_property>
+      <obj_property name="ObjectShortName">jump</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/jumpr" type="logic">
+      <obj_property name="ElementShortName">jumpr</obj_property>
+      <obj_property name="ObjectShortName">jumpr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/pc_plus4" type="array">
+      <obj_property name="ElementShortName">pc_plus4[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_plus4[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/store_type" type="array">
+      <obj_property name="ElementShortName">store_type[1:0]</obj_property>
+      <obj_property name="ObjectShortName">store_type[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/branch" type="logic">
+      <obj_property name="ElementShortName">branch</obj_property>
+      <obj_property name="ObjectShortName">branch</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/branch_taken" type="logic">
+      <obj_property name="ElementShortName">branch_taken</obj_property>
+      <obj_property name="ObjectShortName">branch_taken</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_pc/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_pc/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_pc/next_pc" type="array">
+      <obj_property name="ElementShortName">next_pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">next_pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_pc/pc" type="array">
+      <obj_property name="ElementShortName">pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_cu/instruction" type="array">
+      <obj_property name="ElementShortName">instruction[31:0]</obj_property>
+      <obj_property name="ObjectShortName">instruction[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_cu/alu_op" type="array">
+      <obj_property name="ElementShortName">alu_op[2:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_op[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_cu/reg_write" type="logic">
+      <obj_property name="ElementShortName">reg_write</obj_property>
+      <obj_property name="ObjectShortName">reg_write</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_cu/alu_src" type="logic">
+      <obj_property name="ElementShortName">alu_src</obj_property>
+      <obj_property name="ObjectShortName">alu_src</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_cu/mem_write" type="logic">
+      <obj_property name="ElementShortName">mem_write</obj_property>
+      <obj_property name="ObjectShortName">mem_write</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_cu/store_type" type="array">
+      <obj_property name="ElementShortName">store_type[1:0]</obj_property>
+      <obj_property name="ObjectShortName">store_type[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_cu/mem_read" type="logic">
+      <obj_property name="ElementShortName">mem_read</obj_property>
+      <obj_property name="ObjectShortName">mem_read</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_cu/mem_to_reg" type="logic">
+      <obj_property name="ElementShortName">mem_to_reg</obj_property>
+      <obj_property name="ObjectShortName">mem_to_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_cu/jump" type="logic">
+      <obj_property name="ElementShortName">jump</obj_property>
+      <obj_property name="ObjectShortName">jump</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_cu/jumpr" type="logic">
+      <obj_property name="ElementShortName">jumpr</obj_property>
+      <obj_property name="ObjectShortName">jumpr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_cu/branch" type="logic">
+      <obj_property name="ElementShortName">branch</obj_property>
+      <obj_property name="ObjectShortName">branch</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_cu/opcode" type="array">
+      <obj_property name="ElementShortName">opcode[6:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_cu/funct3" type="array">
+      <obj_property name="ElementShortName">funct3[2:0]</obj_property>
+      <obj_property name="ObjectShortName">funct3[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_cu/funct7" type="array">
+      <obj_property name="ElementShortName">funct7[6:0]</obj_property>
+      <obj_property name="ObjectShortName">funct7[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_rf/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_rf/write_enable" type="logic">
+      <obj_property name="ElementShortName">write_enable</obj_property>
+      <obj_property name="ObjectShortName">write_enable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_rf/read_addr1" type="array">
+      <obj_property name="ElementShortName">read_addr1[4:0]</obj_property>
+      <obj_property name="ObjectShortName">read_addr1[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_rf/read_addr2" type="array">
+      <obj_property name="ElementShortName">read_addr2[4:0]</obj_property>
+      <obj_property name="ObjectShortName">read_addr2[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_rf/write_addr" type="array">
+      <obj_property name="ElementShortName">write_addr[4:0]</obj_property>
+      <obj_property name="ObjectShortName">write_addr[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_rf/write_data" type="array">
+      <obj_property name="ElementShortName">write_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">write_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_rf/read_data1" type="array">
+      <obj_property name="ElementShortName">read_data1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">read_data1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_rf/read_data2" type="array">
+      <obj_property name="ElementShortName">read_data2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">read_data2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_rf/registers" type="array">
+      <obj_property name="ElementShortName">registers[0:31][31:0]</obj_property>
+      <obj_property name="ObjectShortName">registers[0:31][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_rf/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_imm/instruction" type="array">
+      <obj_property name="ElementShortName">instruction[31:0]</obj_property>
+      <obj_property name="ObjectShortName">instruction[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_imm/imm" type="array">
+      <obj_property name="ElementShortName">imm[31:0]</obj_property>
+      <obj_property name="ObjectShortName">imm[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_imm/opcode" type="array">
+      <obj_property name="ElementShortName">opcode[6:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_alu/a" type="array">
+      <obj_property name="ElementShortName">a[31:0]</obj_property>
+      <obj_property name="ObjectShortName">a[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_alu/b" type="array">
+      <obj_property name="ElementShortName">b[31:0]</obj_property>
+      <obj_property name="ObjectShortName">b[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_alu/alu_op" type="array">
+      <obj_property name="ElementShortName">alu_op[2:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_op[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_alu/result" type="array">
+      <obj_property name="ElementShortName">result[31:0]</obj_property>
+      <obj_property name="ObjectShortName">result[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_instruction_memory/address" type="array">
+      <obj_property name="ElementShortName">address[31:0]</obj_property>
+      <obj_property name="ObjectShortName">address[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_instruction_memory/instruction" type="array">
+      <obj_property name="ElementShortName">instruction[31:0]</obj_property>
+      <obj_property name="ObjectShortName">instruction[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_dm/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_dm/mem_write" type="logic">
+      <obj_property name="ElementShortName">mem_write</obj_property>
+      <obj_property name="ObjectShortName">mem_write</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_dm/mem_read" type="logic">
+      <obj_property name="ElementShortName">mem_read</obj_property>
+      <obj_property name="ObjectShortName">mem_read</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_dm/address" type="array">
+      <obj_property name="ElementShortName">address[31:0]</obj_property>
+      <obj_property name="ObjectShortName">address[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_dm/write_data" type="array">
+      <obj_property name="ElementShortName">write_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">write_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_dm/store_type" type="array">
+      <obj_property name="ElementShortName">store_type[1:0]</obj_property>
+      <obj_property name="ObjectShortName">store_type[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_dm/read_data" type="array">
+      <obj_property name="ElementShortName">read_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">read_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_cpu/thermaCore_dm/ram" type="array">
+      <obj_property name="ElementShortName">ram[0:2047][31:0]</obj_property>
+      <obj_property name="ObjectShortName">ram[0:2047][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/rx" type="logic">
+      <obj_property name="ElementShortName">rx</obj_property>
+      <obj_property name="ObjectShortName">rx</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/tx" type="logic">
+      <obj_property name="ElementShortName">tx</obj_property>
+      <obj_property name="ObjectShortName">tx</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/reg_dat_we" type="logic">
+      <obj_property name="ElementShortName">reg_dat_we</obj_property>
+      <obj_property name="ObjectShortName">reg_dat_we</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/reg_dat_re" type="logic">
+      <obj_property name="ElementShortName">reg_dat_re</obj_property>
+      <obj_property name="ObjectShortName">reg_dat_re</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/reg_dat_do" type="array">
+      <obj_property name="ElementShortName">reg_dat_do[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg_dat_do[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/reg_dat_di" type="array">
+      <obj_property name="ElementShortName">reg_dat_di[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg_dat_di[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/recv_state" type="array">
+      <obj_property name="ElementShortName">recv_state[3:0]</obj_property>
+      <obj_property name="ObjectShortName">recv_state[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/recv_divcnt" type="array">
+      <obj_property name="ElementShortName">recv_divcnt[8:0]</obj_property>
+      <obj_property name="ObjectShortName">recv_divcnt[8:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/recv_pattern" type="array">
+      <obj_property name="ElementShortName">recv_pattern[7:0]</obj_property>
+      <obj_property name="ObjectShortName">recv_pattern[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/recv_buf_data" type="array">
+      <obj_property name="ElementShortName">recv_buf_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">recv_buf_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/recv_buf_valid" type="logic">
+      <obj_property name="ElementShortName">recv_buf_valid</obj_property>
+      <obj_property name="ObjectShortName">recv_buf_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/send_pattern" type="array">
+      <obj_property name="ElementShortName">send_pattern[9:0]</obj_property>
+      <obj_property name="ObjectShortName">send_pattern[9:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/send_bitcnt" type="array">
+      <obj_property name="ElementShortName">send_bitcnt[3:0]</obj_property>
+      <obj_property name="ObjectShortName">send_bitcnt[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/send_divcnt" type="array">
+      <obj_property name="ElementShortName">send_divcnt[8:0]</obj_property>
+      <obj_property name="ObjectShortName">send_divcnt[8:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_soc_top/uut/thermaCore_uart/CFG_DIVIDER" type="array">
+      <obj_property name="ElementShortName">CFG_DIVIDER[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CFG_DIVIDER[31:0]</obj_property>
+   </wvobject>
+</wave_config>

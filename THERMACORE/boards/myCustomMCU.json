@@ -1,0 +1,23 @@
+{
+  "build": {
+    "core": "riscv",
+    "extra_flags": "-march=rv32imac -mabi=ilp32 -ffreestanding -nostdlib",
+    "f_cpu": "50000000L",
+    "mcu": "ThermaCore-V",
+    "variant": "standard"
+  },
+  "frameworks": [],
+  "name": "Custom FPGA RISC-V Core (ZedBoard Target)",
+  "upload": {
+    "maximum_size": 131072,
+    "maximum_ram_size": 65536,
+    "protocol": "custom",
+    "protocols": [
+      "custom",
+      "openocd",
+      "jlink"
+    ]
+  },
+  "url": "https://github.com/Lakshmy-CS/ThermaCore-V"
+  "vendor": "Custom"
+}
